@@ -1,0 +1,16 @@
+дек. 16, 2026 11:43:44 AM Lab10App loadLanguage
+INFO: Завантажено мовний пакет для локалі: uk
+дек. 16, 2026 11:43:44 AM Lab10App main
+INFO: Запуск програми (рівень INFO - піде у файл, але НЕ в консоль).
+дек. 16, 2026 11:43:49 AM Lab10App loadLanguage
+INFO: Завантажено мовний пакет для локалі: uk
+дек. 16, 2026 11:43:53 AM Lab10App loadLanguage
+INFO: Завантажено мовний пакет для локалі: en
+дек. 16, 2026 11:46:17 AM Lab10App processFile
+INFO: Початок шифрування файлу: text.txt
+дек. 16, 2026 11:46:17 AM Lab10App processFile
+INFO: Операція успішно завершена для файлу: out.txt
+дек. 16, 2026 11:46:36 AM Lab10App processFile
+INFO: Початок дешифрування файлу: out.txt
+дек. 16, 2026 11:46:36 AM Lab10App processFile
+INFO: Операція успішно завершена для файлу: out.txt
